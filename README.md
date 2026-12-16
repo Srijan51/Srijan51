@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="./assets/metro.svg" width="100%" alt="Srijan Das: a metro line from school to an internship">
+  <img src="./banner.svg" width="100%" alt="Srijan Das: Srijan Das, backend developer: a train crossing Howrah Bridge and my journey from school to college and beyond">
 </p>
 
 ### Hi, I’m Srijan 👋
 
 I’m a second-year B.Tech CSE (AI & ML) student at Academy of Technology. I like building backends that make AI do something useful, and I show up to hackathons to learn.
+
+<p align="center"><img src="./departures.svg" width="100%" alt="Departure board of my projects: Zero Hour, VeriDoc, web utilities"></p>
 
 ## 🚉 Line 1: things I’ve built
 
